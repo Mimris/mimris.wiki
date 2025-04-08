@@ -1,13 +1,14 @@
 Welcome to the mimris-modeling-app wiki!
-# Mimris Modelling App Project Plan
+
+# Project Plan for Mimris Modelling App development
 
 ## 1. Project Overview
 
-The "Mimris Modelling App" project aims to develop a modeling application that allows users to create, visualize, and manipulate 3D models with ease.
+The "Mimris Modelling App" project aims to develop a modeling application that allows users to create, visualize, and manipulate Models and Metamodels in a cyclic process.
 
 ## 2. Scope Domain
 
-The project scope includes the development of the application, testing, and deployment. The app will provide features for 3D modeling, visualization, and manipulation. The project boundaries are limited to the application development and do not include marketing or distribution activities.
+The project scope includes the development of the application, testing, and deployment. The app will provide features for modeling, visualization, and manipulation. The project boundaries are limited to the application development and do not include marketing or distribution activities.
 
 ## 3. Key Stakeholders
 
@@ -30,10 +31,10 @@ gantt
     title Product Roadmap
     dateFormat  YYYY-MM-DD
     section Phase 1: Development
-    Task 1 :a1, 2025-01-01, 90d
-    Task 2 :after a1, 60d
+    Move all code to Mimris :a1, 2025-04-01, 9d
+    Update Contribution docs :after a1, 20d
     section Phase 2: Testing and Deployment
-    Task 3 :2025-06-01, 30d
+    Task 3 :a3 2025-06-01, 30d
     Task 4 :after a3, 20d
 ```
 
