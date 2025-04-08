@@ -34,8 +34,8 @@ gantt
     Move all code to Mimris :a1, 2025-04-01, 9d
     Update Contribution docs :after a1, 20d
     section Phase 2: Testing and Deployment
-    Task 3 :a3, 2025-06-01, 30d
-    Task 4 :after a3, 20d
+    Update Redux :a3, 2025-05-01, 30d
+    Convert to Shadcn :after a3, 20d
 ```
 
 ## 6. Resources
