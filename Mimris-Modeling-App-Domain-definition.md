@@ -11,12 +11,12 @@ The scope of MMA includes basic modeling capabilities to construct models, as we
 ## Concepts
 
 - **Model:** A representation of a system, used to understand, analyze, or simulate the system.
-- **Metamodel:** A model of a model. In the context of MMA, this refers to the structure or schema that defines a model.
+- **Metamodel:** A model of a models types. In the context of MMA, this refers to the Objecttype and Relationshiptype structure or schema that defines a model.
 
 ## Objectives
 
 - To provide a user-friendly interface for creating models and metamodels.
-- To enable seamless switching between modeling and metamodeling functions.
+- To enable seamless switching between modeling and metamodeling functions to create a cyclic enhancement.
 - To support the understanding, analysis, and simulation of systems via modeling.
 
 ## Stakeholders
